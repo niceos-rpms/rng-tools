@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://sourceforge.net/projects/gkernel/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "rng-tools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "rng-tools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1a9783a9e135c4bc4211490fbb42b38dac9fbc72307cc98699250960c2021eca"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4b410929b3fefe13c9eb8b6b9b956a05ad07aabab80a82da6ff74f3da89c1897"
+        }
+      ],
+      "purl": "pkg:rpm/rng-tools@5-1",
+      "type": "library",
+      "version": "5-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "60a102b6603bbcce2da341470cad42eeaa9564a16b4490e7867026ca11a3078e"
+        }
+      ],
+      "name": "rng-tools-5.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://downloads.sourceforge.net/project/gkernel/rng-tools/5/rng-tools-5.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "rng-tools-5.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f00fe60ff19fe22347103ff0ae60ab6c9f5e5713b598ec9921c7c185c548cf95"
+        }
+      ],
+      "name": "rngd.service",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/rng-tools/rngd.service"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "rngd.service"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://sourceforge.net/projects/gkernel/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "rng-tools",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "rng-tools"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "5-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1a9783a9e135c4bc4211490fbb42b38dac9fbc72307cc98699250960c2021eca"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4b410929b3fefe13c9eb8b6b9b956a05ad07aabab80a82da6ff74f3da89c1897"
+        }
+      ],
+      "purl": "pkg:rpm/rng-tools@5-1",
+      "type": "library",
+      "version": "5-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

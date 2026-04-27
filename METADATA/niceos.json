@@ -1,0 +1,111 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:rng-tools:rng-tools:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "systemd"
+    ],
+    "Requires": [
+      "systemd"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/rng-tools@5-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "4b410929b3fefe13c9eb8b6b9b956a05ad07aabab80a82da6ff74f3da89c1897",
+  "metadata_format": 2,
+  "package_dir": "rng-tools",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/rng-tools.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "rng-tools-5.tar.gz",
+        "gost12": "e02025fbcbda4e803a400244e21ab31283a45d5664fcb00ed16b965256870cd6",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "rng-tools-5.tar.gz",
+        "remote_url": "https://downloads.sourceforge.net/project/gkernel/rng-tools/5/rng-tools-5.tar.gz",
+        "sha256": "60a102b6603bbcce2da341470cad42eeaa9564a16b4490e7867026ca11a3078e",
+        "size": 122182,
+        "token": "https://downloads.sourceforge.net/project/gkernel/rng-tools/5/rng-tools-5.tar.gz",
+        "wanted": "rng-tools-5.tar.gz"
+      },
+      {
+        "dst_name": "rngd.service",
+        "gost12": "cfda4c4d97f6a51001b65a2082a79bb165173f9fe4feff47812cfdca99dd76f2",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "rngd.service",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/rng-tools/rngd.service",
+        "sha256": "f00fe60ff19fe22347103ff0ae60ab6c9f5e5713b598ec9921c7c185c548cf95",
+        "size": 241,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/rng-tools/rngd.service",
+        "wanted": "rngd.service"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 2,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "5-1",
+    "gost12": "de8ebab7b67bf624f946ff87c7ee2a141d7db9cfb5bf23b6830e790beb48fd40",
+    "license": "GPL-2.0-or-later",
+    "name_tag": "rng-tools",
+    "preprocessed_sha256": "bea5d5e71ba2785b98ad6ee4b023a15fa2984946773b6c69ad3a7b01432f1ed1",
+    "release": "1",
+    "sha256": "1a9783a9e135c4bc4211490fbb42b38dac9fbc72307cc98699250960c2021eca",
+    "summary": "Random number generator tools",
+    "url": "https://sourceforge.net/projects/gkernel/",
+    "version": "5"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "downloads.sourceforge.net",
+      "raw.githubusercontent.com",
+      "sourceforge.net"
+    ]
+  }
+}
